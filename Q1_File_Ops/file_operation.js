@@ -25,5 +25,3 @@ fs.writeFile('input.txt', content, (err) => {
 
     console.log('Word count:', wordCount);
 });
-
-
