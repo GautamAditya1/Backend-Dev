@@ -72,7 +72,7 @@ Helps in debugging
 “Without error handling, even a small issue can break your app.”
 
 8. Difference between writeFile and appendFile
-
+ 
 ans. writeFile:
 
 Replaces existing content
