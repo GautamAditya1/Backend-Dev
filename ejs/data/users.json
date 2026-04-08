@@ -1,0 +1,63 @@
+[
+    {
+        "id": 1,
+        "name": "aditya",
+        "email": "example@gmail.com",
+        "phone": "1234567890"
+    },
+    {
+        "id": 2,
+        "name": "aditya",
+        "email": "example1@gmail.com",
+        "phone": "1234567890"
+    },
+    {
+        "id": 3,
+        "name": "aditya",
+        "email": "example2@gmail.com",
+        "phone": "1234567890"
+    },
+    {
+        "id": 1,
+        "name": "aditya",
+        "email": "example3@gmail.com",
+        "phone": "1234567890"
+    },
+    {
+        "id": 4,
+        "name": "aditya",
+        "email": "example@gmail.com",
+        "phone": "1234567890"
+    },
+    {
+        "id": 5,
+        "name": "aditya",
+        "email": "example4@gmail.com",
+        "phone": "1234567890"
+    },
+    {
+        "id": 6,
+        "name": "aditya",
+        "email": "example5@gmail.com",
+        "phone": "1234567890"
+    },
+    {
+        "id": 7,
+        "mame": "aditya",
+        "email": "example6@gmail.com",
+        "phone": "1234567890"
+    },
+    {
+        "id": 8,
+        "mame": "aditya",
+        "email": "example7@gmail.com",
+        "phone": "1234567890"
+    },
+    {
+        "id": 9,
+        "mame": "aditya",
+        "email": "example8@gmail.com",
+        "phone": "1234567890"
+    }
+
+]
